@@ -1,4 +1,4 @@
-`/brush [brush-args]` (alias `/b`)
+#### `/brush [brush-args]` (alias `/b`)
 * Without args: shows the current brush that you have
 * With args: pass
 ```
@@ -9,7 +9,7 @@ Performer: type
 Voxel: minecraft:air
 ```
 
-`/v [material]`
+#### `/v [material]`
 * Sets your primary material
 * Otherwise, uses the block you're looking at
 ```
@@ -19,7 +19,7 @@ Voxel: minecraft:leaves[check_decay=false,decayable=false,variant=spruce]
 >/v TODO block
 ```
 
-`/vc [<sniper>] <center>`
+#### `/vc [<sniper>] <center>`
 * pass
 ```
 >/vc
@@ -27,7 +27,7 @@ Voxel: minecraft:leaves[check_decay=false,decayable=false,variant=spruce]
 [Usage: /%s %s] vc [<sniper>] <center>
 ```
 
-`/vh`
+#### `/vh`
 * pass
 
 ```
