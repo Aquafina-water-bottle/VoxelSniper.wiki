@@ -1,4 +1,6 @@
-pass
+
+References:
+* List of all brushes: [click here](../blob/sponge-1.12/src/main/java/com/thevoxelbox/voxelsniper/VoxelSniper.java#L185)
 
 Brushes.get().registerSniperBrush(BallBrush.class, "b", "ball");
 Brushes.get().registerSniperBrush(BiomeBrush.class, "bio", "biome");
