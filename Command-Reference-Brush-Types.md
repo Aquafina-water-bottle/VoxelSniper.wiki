@@ -1,178 +1,178 @@
-### References:
-* List of all brushes: [click here](../blob/sponge-1.12/src/main/java/com/thevoxelbox/voxelsniper/VoxelSniper.java#L185)
-
-#### `/ball` (alias `/b`)
+#### `/b ball` (alias `/b b`)
 * pass
 
-#### `/biome` (alias `/bio`)
+#### `/b biome` (alias `/b bio`)
 * pass
 
-#### `/blendball` (alias `/bb`)
+#### `/b blendball` (alias `/b bb`)
 * pass
 
-#### `/blenddisc` (alias `/bd`)
+#### `/b blenddisc` (alias `/b bd`)
 * pass
 
-#### `/blendvoxel` (alias `/bv`)
+#### `/b blendvoxel` (alias `/b bv`)
 * pass
 
-#### `/blendvoxeldisc` (alias `/bvd`)
+#### `/b blendvoxeldisc` (alias `/b bvd`)
 * pass
 
-#### `/splatblob` (alias `/blob`)
+#### `/b splatblob` (alias `/b blob`)
 * pass
 
-#### `/canyon` (alias `/ca`)
+#### `/b canyon` (alias `/b ca`)
 * pass
 
-#### `/canyonselection` (alias `/cas`)
+#### `/b canyonselection` (alias `/b cas`)
 * pass
 
-#### `/checkervoxeldisc` (alias `/cvd`)
+#### `/b checkervoxeldisc` (alias `/b cvd`)
 * pass
 
-#### `/cleansnow` (alias `/cls`)
+#### `/b cleansnow` (alias `/b cls`)
 * pass
 
-#### `/comet` (alias `/com`)
+#### `/b comet` (alias `/b com`)
 * pass
 
-#### `/cylinder` (alias `/c`)
+#### `/b cylinder` (alias `/b c`)
 * pass
 
-#### `/disc` (alias `/d`)
+#### `/b disc` (alias `/b d`)
 * pass
 
-#### `/discface` (alias `/df`)
+#### `/b discface` (alias `/b df`)
 * pass
 
-#### `/drain`
+#### `/b drain`
 * pass
 
-#### `/ellipse` (alias `/el`)
+#### `/b ellipse` (alias `/b el`)
 * pass
 
-#### `/ellipsoid` (alias `/elo`)
+#### `/b ellipsoid` (alias `/b elo`)
 * pass
 
-#### `/entity` (alias `/en`)
+#### `/b entity` (alias `/b en`)
 * pass
 
-#### `/entityremoval` (alias `/er`)
+#### `/b entityremoval` (alias `/b er`)
 * pass
 
-#### `/erode` (alias `/e`)
+#### `/b erode` (alias `/b e`)
 * pass
 
-#### `/extrude` (alias `/ex`)
+#### `/b extrude` (alias `/b ex`)
 * pass
 
-#### `/filldown` (alias `/fd`)
+#### `/b filldown` (alias `/b fd`)
 * pass
 
-#### `/flatocean` (alias `/fo`)
+#### `/b flatocean` (alias `/b fo`)
 * pass
 
-#### `/heatray` (alias `/hr`)
+#### `/b heatray` (alias `/b hr`)
 * pass
 
-#### `/jockey`
+#### `/b jockey`
 * pass
 
-#### `/lightning` (alias `/light`)
+#### `/b lightning` (alias `/b light`)
 * pass
 
-#### `/line` (alias `/l`)
+#### `/b line` (alias `/b l`)
 * pass
 
-#### `/ocean` (alias `/o`)
+#### `/b ocean` (alias `/b o`)
 * pass
 
-#### `/overlay` (alias `/over`)
+#### `/b overlay` (alias `/b over`)
 * pass
 
-#### `/randomerode` (alias `/re`)
+#### `/b randomerode` (alias `/b re`)
 * pass
 
-#### `/generatechunk` (alias `/gc`)
+#### `/b generatechunk` (alias `/b gc`)
 * pass
 
-#### `/ring` (alias `/ri`)
+#### `/b ring` (alias `/b ri`)
 * pass
 
-#### `/rotation3d` (alias `/rot3`, `/rot`, `/rotation`)
+#### `/b rotation3d` (alias `/b rot3`, `/b rot`, `/b rotation`)
 * pass
 
-#### `/ruler` (alias `/r`)
+#### `/b ruler` (alias `/b r`)
 * pass
 
-#### `/set`
+#### `/b set`
 * pass
 
-#### `/shellball` (alias `/shb`)
+#### `/b shellball` (alias `/b shb`)
 * pass
 
-#### `/shellset` (alias `/shs`)
+#### `/b shellset` (alias `/b shs`)
 * pass
 
-#### `/shellvoxel` (alias `/shv`)
+#### `/b shellvoxel` (alias `/b shv`)
 * pass
 
-#### `/signoverwriter` (alias `/sio`)
+#### `/b signoverwriter` (alias `/b sio`)
 * pass
 
-#### `/snipe` (alias `/s`)
+#### `/b snipe` (alias `/b s`)
 * pass
 
-#### `/snowcone` (alias `/snow`)
+#### `/b snowcone` (alias `/b snow`)
 * pass
 
-#### `/splatball` (alias `/sb`)
+#### `/b splatball` (alias `/b sb`)
 * pass
 
-#### `/splatdisc` (alias `/sd`)
+#### `/b splatdisc` (alias `/b sd`)
 * pass
 
-#### `/splatteroverlay` (alias `/sover`)
+#### `/b splatteroverlay` (alias `/b sover`)
 * pass
 
-#### `/splattervoxel` (alias `/sv`)
+#### `/b splattervoxel` (alias `/b sv`)
 * pass
 
-#### `/splatvoxeldisc` (alias `/svd`)
+#### `/b splatvoxeldisc` (alias `/b svd`)
 * pass
 
-#### `/stencil` (alias `/st`)
+#### `/b stencil` (alias `/b st`)
 * pass
 
-#### `/stencillist` (alias `/sl`)
+#### `/b stencillist` (alias `/b sl`)
 * pass
 
-#### `/threepointcircle` (alias `/tpc`)
+#### `/b threepointcircle` (alias `/b tpc`)
 * pass
 
-#### `/tree` treesnipe (alias `/t`)
+#### `/b tree` treesnipe (alias `/b t`)
 * pass
 
-#### `/triangle` (alias `/tri`)
+#### `/b triangle` (alias `/b tri`)
 * pass
 
-#### `/underlay` (alias `/under`)
+#### `/b underlay` (alias `/b under`)
 * pass
 
-#### `/voltmeter` (alias `/volt`)
+#### `/b voltmeter` (alias `/b volt`)
 * pass
 
-#### `/voxel` (alias `/v`)
+#### `/b voxel` (alias `/b v`)
 * pass
 
-#### `/voxeldisc` (alias `/vd`)
+#### `/b voxeldisc` (alias `/b vd`)
 * pass
 
-#### `/voxeldiscface` (alias `/vdf`)
+#### `/b voxeldiscface` (alias `/b vdf`)
 * pass
 
-#### `/warp` (alias `/w`)
+#### `/b warp` (alias `/b w`)
 * pass
 
+
+## References:
+* List of all brushes (via code inspection): [click here](../blob/sponge-1.12/src/main/java/com/thevoxelbox/voxelsniper/VoxelSniper.java#L185)
 
