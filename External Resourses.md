@@ -1,6 +1,6 @@
 Resourses used to create this wiki
 
-### External links
+## External links
 Sponge forum post with a miniature summary of commands:
  [click here](https://forums.spongepowered.org/t/voxelsniper-long-range-terrain-editing-v8-0-0-1-8-9-1-10-2/10695)
 
