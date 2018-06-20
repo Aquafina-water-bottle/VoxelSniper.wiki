@@ -1,61 +1,178 @@
 ### References:
 * List of all brushes: [click here](../blob/sponge-1.12/src/main/java/com/thevoxelbox/voxelsniper/VoxelSniper.java#L185)
 
-Brushes.get().registerSniperBrush(BallBrush.class, "b", "ball");
-Brushes.get().registerSniperBrush(BiomeBrush.class, "bio", "biome");
-Brushes.get().registerSniperBrush(BlendBallBrush.class, "bb", "blendball");
-Brushes.get().registerSniperBrush(BlendDiscBrush.class, "bd", "blenddisc");
-Brushes.get().registerSniperBrush(BlendVoxelBrush.class, "bv", "blendvoxel");
-Brushes.get().registerSniperBrush(BlendVoxelDiscBrush.class, "bvd", "blendvoxeldisc");
-Brushes.get().registerSniperBrush(BlobBrush.class, "blob", "splatblob");
-Brushes.get().registerSniperBrush(CanyonBrush.class, "ca", "canyon");
-Brushes.get().registerSniperBrush(CanyonSelectionBrush.class, "cas", "canyonselection");
-Brushes.get().registerSniperBrush(CheckerVoxelDiscBrush.class, "cvd", "checkervoxeldisc");
-Brushes.get().registerSniperBrush(CleanSnowBrush.class, "cls", "cleansnow");
-Brushes.get().registerSniperBrush(CometBrush.class, "com", "comet");
-Brushes.get().registerSniperBrush(CylinderBrush.class, "c", "cylinder");
-Brushes.get().registerSniperBrush(DiscBrush.class, "d", "disc");
-Brushes.get().registerSniperBrush(DiscFaceBrush.class, "df", "discface");
-Brushes.get().registerSniperBrush(DrainBrush.class, "drain");
-Brushes.get().registerSniperBrush(EllipseBrush.class, "el", "ellipse");
-Brushes.get().registerSniperBrush(EllipsoidBrush.class, "elo", "ellipsoid");
-Brushes.get().registerSniperBrush(EntityBrush.class, "en", "entity");
-Brushes.get().registerSniperBrush(EntityRemovalBrush.class, "er", "entityremoval");
-Brushes.get().registerSniperBrush(ErodeBrush.class, "e", "erode");
-Brushes.get().registerSniperBrush(ExtrudeBrush.class, "ex", "extrude");
-Brushes.get().registerSniperBrush(FillDownBrush.class, "fd", "filldown");
-Brushes.get().registerSniperBrush(FlatOceanBrush.class, "fo", "flatocean");
-Brushes.get().registerSniperBrush(HeatRayBrush.class, "hr", "heatray");
-Brushes.get().registerSniperBrush(JockeyBrush.class, "jockey");
-Brushes.get().registerSniperBrush(LightningBrush.class, "light", "lightning");
-Brushes.get().registerSniperBrush(LineBrush.class, "l", "line");
-Brushes.get().registerSniperBrush(OceanBrush.class, "o", "ocean");
-Brushes.get().registerSniperBrush(OverlayBrush.class, "over", "overlay");
-Brushes.get().registerSniperBrush(RandomErodeBrush.class, "re", "randomerode");
-Brushes.get().registerSniperBrush(RegenerateChunkBrush.class, "gc", "generatechunk");
-Brushes.get().registerSniperBrush(RingBrush.class, "ri", "ring");
-Brushes.get().registerSniperBrush(Rot3DBrush.class, "rot3", "rotation3d", "rot", "rotation");
-Brushes.get().registerSniperBrush(RulerBrush.class, "r", "ruler");
-Brushes.get().registerSniperBrush(SetBrush.class, "set");
-Brushes.get().registerSniperBrush(ShellBallBrush.class, "shb", "shellball");
-Brushes.get().registerSniperBrush(ShellSetBrush.class, "shs", "shellset");
-Brushes.get().registerSniperBrush(ShellVoxelBrush.class, "shv", "shellvoxel");
-Brushes.get().registerSniperBrush(SignOverwriteBrush.class, "sio", "signoverwriter");
-Brushes.get().registerSniperBrush(SnipeBrush.class, "s", "snipe");
-Brushes.get().registerSniperBrush(SnowConeBrush.class, "snow", "snowcone");
-Brushes.get().registerSniperBrush(SplatterBallBrush.class, "sb", "splatball");
-Brushes.get().registerSniperBrush(SplatterDiscBrush.class, "sd", "splatdisc");
-Brushes.get().registerSniperBrush(SplatterOverlayBrush.class, "sover", "splatteroverlay");
-Brushes.get().registerSniperBrush(SplatterVoxelBrush.class, "sv", "splattervoxel");
-Brushes.get().registerSniperBrush(SplatterDiscBrush.class, "svd", "splatvoxeldisc");
-Brushes.get().registerSniperBrush(StencilBrush.class, "st", "stencil");
-Brushes.get().registerSniperBrush(StencilListBrush.class, "sl", "stencillist");
-Brushes.get().registerSniperBrush(ThreePointCircleBrush.class, "tpc", "threepointcircle");
-Brushes.get().registerSniperBrush(TreeSnipeBrush.class, "t", "tree", "treesnipe");
-Brushes.get().registerSniperBrush(TriangleBrush.class, "tri", "triangle");
-Brushes.get().registerSniperBrush(UnderlayBrush.class, "under", "underlay");
-Brushes.get().registerSniperBrush(VoltMeterBrush.class, "volt", "voltmeter");
-Brushes.get().registerSniperBrush(VoxelBrush.class, "v", "voxel");
-Brushes.get().registerSniperBrush(VoxelDiscBrush.class, "vd", "voxeldisc");
-Brushes.get().registerSniperBrush(VoxelDiscFaceBrush.class, "vdf", "voxeldiscface");
-Brushes.get().registerSniperBrush(WarpBrush.class, "w", "warp");
+#### `/ball` (alias `/b`)
+* pass
+
+#### `/biome` (alias `/bio`)
+* pass
+
+#### `/blendball` (alias `/bb`)
+* pass
+
+#### `/blenddisc` (alias `/bd`)
+* pass
+
+#### `/blendvoxel` (alias `/bv`)
+* pass
+
+#### `/blendvoxeldisc` (alias `/bvd`)
+* pass
+
+#### `/splatblob` (alias `/blob`)
+* pass
+
+#### `/canyon` (alias `/ca`)
+* pass
+
+#### `/canyonselection` (alias `/cas`)
+* pass
+
+#### `/checkervoxeldisc` (alias `/cvd`)
+* pass
+
+#### `/cleansnow` (alias `/cls`)
+* pass
+
+#### `/comet` (alias `/com`)
+* pass
+
+#### `/cylinder` (alias `/c`)
+* pass
+
+#### `/disc` (alias `/d`)
+* pass
+
+#### `/discface` (alias `/df`)
+* pass
+
+#### `/drain`
+* pass
+
+#### `/ellipse` (alias `/el`)
+* pass
+
+#### `/ellipsoid` (alias `/elo`)
+* pass
+
+#### `/entity` (alias `/en`)
+* pass
+
+#### `/entityremoval` (alias `/er`)
+* pass
+
+#### `/erode` (alias `/e`)
+* pass
+
+#### `/extrude` (alias `/ex`)
+* pass
+
+#### `/filldown` (alias `/fd`)
+* pass
+
+#### `/flatocean` (alias `/fo`)
+* pass
+
+#### `/heatray` (alias `/hr`)
+* pass
+
+#### `/jockey`
+* pass
+
+#### `/lightning` (alias `/light`)
+* pass
+
+#### `/line` (alias `/l`)
+* pass
+
+#### `/ocean` (alias `/o`)
+* pass
+
+#### `/overlay` (alias `/over`)
+* pass
+
+#### `/randomerode` (alias `/re`)
+* pass
+
+#### `/generatechunk` (alias `/gc`)
+* pass
+
+#### `/ring` (alias `/ri`)
+* pass
+
+#### `/rotation3d` (alias `/rot3`, `/rot`, `/rotation`)
+* pass
+
+#### `/ruler` (alias `/r`)
+* pass
+
+#### `/set`
+* pass
+
+#### `/shellball` (alias `/shb`)
+* pass
+
+#### `/shellset` (alias `/shs`)
+* pass
+
+#### `/shellvoxel` (alias `/shv`)
+* pass
+
+#### `/signoverwriter` (alias `/sio`)
+* pass
+
+#### `/snipe` (alias `/s`)
+* pass
+
+#### `/snowcone` (alias `/snow`)
+* pass
+
+#### `/splatball` (alias `/sb`)
+* pass
+
+#### `/splatdisc` (alias `/sd`)
+* pass
+
+#### `/splatteroverlay` (alias `/sover`)
+* pass
+
+#### `/splattervoxel` (alias `/sv`)
+* pass
+
+#### `/splatvoxeldisc` (alias `/svd`)
+* pass
+
+#### `/stencil` (alias `/st`)
+* pass
+
+#### `/stencillist` (alias `/sl`)
+* pass
+
+#### `/threepointcircle` (alias `/tpc`)
+* pass
+
+#### `/tree` treesnipe (alias `/t`)
+* pass
+
+#### `/triangle` (alias `/tri`)
+* pass
+
+#### `/underlay` (alias `/under`)
+* pass
+
+#### `/voltmeter` (alias `/volt`)
+* pass
+
+#### `/voxel` (alias `/v`)
+* pass
+
+#### `/voxeldisc` (alias `/vd`)
+* pass
+
+#### `/voxeldiscface` (alias `/vdf`)
+* pass
+
+#### `/warp` (alias `/w`)
+* pass
+
+
